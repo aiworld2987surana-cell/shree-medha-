@@ -1,0 +1,6 @@
+{
+  "name": "Shree Medha College",
+  "description": "Events and Notices portal for Shree Medha Degree College (SMDC)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
